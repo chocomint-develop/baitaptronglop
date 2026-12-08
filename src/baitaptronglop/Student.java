@@ -1,4 +1,5 @@
 package baitaptronglop;
+import java.util.Scanner; 
 
 public class Student {
 	private int ID;
@@ -25,6 +26,7 @@ public class Student {
 	public int getAge() {
 		return age;
 	}
+	
 	public Student() {
 		
 	}
@@ -34,6 +36,28 @@ public class Student {
 		this.age = age;
 	}
 	
-	Student s;
+	public static Student inputStudent() {
+		Scanner scan = new Scanner(System.in);
+		Student s1 = new Student();
+		
+		System.out.print("Nhap id Sinh Vien: ");
+		s1.setID(scan.nextInt());
+		scan.nextLine();
+		
+		System.out.print("Nhap ten Sinh Vien: ");
+		s1.setName(scan.nextLine());
+		
+		System.out.print("Nhap tuoi Sinh Vien: ");
+		s1.setAge(scan.nextInt());
+		
+		return s1;
+	}
+	
+	public static void printStudent(Student s) {
+		System.out.print("ID Sinh Vien là: "+s.getID());
+		System.out.print("Ten Sinh Vien là: "+s.getName());
+		System.out.print("ID Sinh Vien là: "+s.getAge());
+		
+	}
 	
 }
