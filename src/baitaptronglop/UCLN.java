@@ -20,7 +20,8 @@ public class UCLN {
             }
         }
         System.out.println("uoc chung lon nhat la: "+UCLN);
-
+        scan.close();
 	}
 
 }
+ 
